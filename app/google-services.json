@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "312752655510",
+    "project_id": "pinwheel-8fbdd",
+    "storage_bucket": "pinwheel-8fbdd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:312752655510:android:2fbd8da56e5f6af44cc6b7",
+        "android_client_info": {
+          "package_name": "com.pinwheel.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGUBCtYcs9jvOcctxFR165bD27VDv9Ao8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
